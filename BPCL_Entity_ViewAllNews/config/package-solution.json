@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "bpcl-entity-view-all-news-client-side-solution",
+    "id": "af785614-1970-4b58-977c-d5b340d29d89",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "bpcl-entity-view-all-news description"
+      },
+      "longDescription": {
+        "default": "bpcl-entity-view-all-news description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "bpcl-entity-view-all-news Feature",
+        "description": "The feature that activates elements of the bpcl-entity-view-all-news solution.",
+        "id": "f256c8b4-3555-4357-809d-0e6d71592926",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/bpcl-entity-view-all-news.sppkg"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "view-all-news-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/viewAllNews/ViewAllNewsWebPart.js",
+          "manifest": "./src/webparts/viewAllNews/ViewAllNewsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ViewAllNewsWebPartStrings": "lib/webparts/viewAllNews/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "bpcl-entity-view-all-news",
+    "libraryId": "af785614-1970-4b58-977c-d5b340d29d89",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "bpcl-entity-view-all-news",
+    "solutionShortDescription": "bpcl-entity-view-all-news description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
